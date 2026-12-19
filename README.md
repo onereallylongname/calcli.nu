@@ -7,13 +7,14 @@
 ╚██████╗██║  ██║███████╗╚██████╗███████╗██║
  ╚═════╝╚═╝  ╚═╝╚══════╝ ╚═════╝╚══════╝╚═╝
                                            
+```
 
 # calcli
 
-```
+
 A terminal application written in Nushell with interactive TUI and multi-calendar ICS support.
 
-[snapshoot_main](./docs/images/Screenshot_2026-12-18_23-55-12.png)
+![snapshoot_main](./docs/images/Screenshot_2026-12-18_23-55-12.png)
 
 View up to 6 calendars at a time, refresh them at a click of a button.
 
