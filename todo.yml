@@ -1,0 +1,139 @@
+- id: 9a8c29b994
+  done: true
+  summary: 'Write core: theme consts, ICS line-unfold + property/param parser, Windows->IANA tz map, datetime parse (UTC/TZID/DATE, DST-gap fallback)'
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T16:39:15Z"
+  tags:
+    - calcli
+    - core
+    - next
+  links:
+    - ./plan.md
+- id: 7b0912ad19
+  done: true
+  summary: 'Implement cal fetch: --url / --file / CALCLI_URL env, normalize masters+overrides to NUON cache + metadata'
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T17:00:06Z"
+  tags:
+    - calcli
+    - core
+  links: []
+- id: 3c5a33fd3f
+  done: true
+  summary: 'Implement query-time RRULE expansion: FREQ, INTERVAL, COUNT/UNTIL, BYDAY ordinals, BYMONTHDAY/BYMONTH, EXDATE, RECURRENCE-ID overrides'
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T16:39:15Z"
+  tags:
+    - calcli
+    - core
+  links: []
+- id: 41d066efc9
+  done: true
+  summary: Implement shared events-in window query + hide rules (cancelled/free/declined, localized prefixes) with --all
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T16:39:15Z"
+  tags:
+    - calcli
+    - core
+  links: []
+- id: 0c44b20101
+  done: true
+  summary: Implement CLI cal now/next/day/week/search (tables, --pretty shared renderer, --from/--to)
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T17:00:06Z"
+  tags:
+    - calcli
+    - cli
+  links: []
+- id: c415ea2e62
+  done: true
+  summary: 'Implement TUI shell: alt screen, bordered layout header/footer (lazygit+glow look), min-size guard 24 rows x80 cols, resize'
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T17:00:06Z"
+  tags:
+    - calcli
+    - tui
+  links: []
+- id: 8143d21f27
+  done: true
+  summary: Implement TUI day + week time grids 07-19 30min scrollable, now-line, overlap split columns
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T17:00:06Z"
+  tags:
+    - calcli
+    - tui
+  links: []
+- id: 5d10b9da8d
+  done: true
+  summary: Implement TUI detail pane, hjkl/arrows nav, / filter, n/N, Esc, q, auto-refresh via input listen --timeout
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T17:00:06Z"
+  tags:
+    - calcli
+    - tui
+  links: []
+- id: 3e008ce20d
+  done: true
+  summary: Implement cal selftest against test.ics (pass/fail table)
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T16:39:16Z"
+  tags:
+    - calcli
+    - test
+  links: []
+- id: 1003bab817
+  done: true
+  summary: Update plan.md docs to match decisions
+  date: "2026-12-11T16:04:57Z"
+  updated: "2026-12-11T17:00:06Z"
+  tags:
+    - calcli
+    - docs
+  links: []
+- id: cee31cc77f
+  done: true
+  summary: 'Refine sub-row now-line rendering: choose quarter-hour line glyphs or eighth-height Unicode blocks before implementation'
+  date: "2026-12-15T09:13:33Z"
+  updated: "2026-12-15T09:21:36Z"
+  tags:
+    - calcli
+    - tui
+    - refine
+  links:
+    - ./calcli.nu
+- id: 1396ee9a19
+  done: true
+  summary: Extract self-tests and test helpers into calcli_test.nu; verify standalone runner and production module
+  date: "2026-12-15T10:02:10Z"
+  updated: "2026-12-15T10:07:44Z"
+  tags:
+    - calcli
+    - test
+  links:
+    - ./calcli.nu
+- id: d385d81f7a
+  done: true
+  summary: Anonymize test.ics as fictional Unicorn Rock Foundary (rock/punk/metal theme); update calcli_test.nu fixtures
+  date: "2026-12-15T10:18:16Z"
+  updated: "2026-12-15T10:21:03Z"
+  tags:
+    - calcli
+    - test
+  links:
+    - ./test.ics
+- id: 09fa88a879
+  done: true
+  summary: Implement multi-calendar support and follow-now TUI
+  date: "2026-12-18T14:46:42Z"
+  updated: "2026-12-18T15:01:35Z"
+  tags:
+    - calcli
+  links: []
+- id: b3f8e053b1
+  done: true
+  summary: Fix hidden-weekday navigation and move colored calendar names to the TUI footer
+  date: "2026-12-18T15:15:37Z"
+  updated: "2026-12-18T15:19:26Z"
+  tags:
+    - calcli
+  links: []
