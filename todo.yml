@@ -137,3 +137,11 @@
   tags:
     - calcli
   links: []
+- id: daf0dd5ec2
+  done: false
+  summary: Add to awesome nushell
+  date: "2026-12-19T00:45:19Z"
+  updated: ""
+  tags: []
+  links:
+    - https://github.com/nushell/awesome-nu
